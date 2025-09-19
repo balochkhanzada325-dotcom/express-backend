@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+
+# Dependency directories
+bower_components/
+
+# TypeScript files
+*.tsbuildinfo
+
+# MacOS specific files
+.DS_Store
+
+# IDE/Editor files
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# npm package lock file
+package-lock.json
